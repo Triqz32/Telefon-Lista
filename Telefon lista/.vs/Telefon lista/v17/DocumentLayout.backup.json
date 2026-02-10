@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\elias.larsson10\\Desktop\\Lektion programmering\\Telefon lista\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6B25AB1-7929-4E7E-8F50-E2070DC4BCF4}|Telefon lista\\Telefon lista.csproj|c:\\users\\elias.larsson10\\desktop\\lektion programmering\\telefon lista\\telefon lista\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6B25AB1-7929-4E7E-8F50-E2070DC4BCF4}|Telefon lista\\Telefon lista.csproj|solutionrelative:telefon lista\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\elias.larsson10\\Desktop\\Lektion programmering\\Telefon lista\\Telefon lista\\Program.cs",
+              "RelativeDocumentMoniker": "Telefon lista\\Program.cs",
+              "ToolTip": "C:\\Users\\elias.larsson10\\Desktop\\Lektion programmering\\Telefon lista\\Telefon lista\\Program.cs*",
+              "RelativeToolTip": "Telefon lista\\Program.cs*",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAAHAAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T10:48:59.014Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

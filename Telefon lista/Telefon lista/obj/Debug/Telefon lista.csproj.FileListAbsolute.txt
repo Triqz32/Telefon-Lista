@@ -1,0 +1,7 @@
+C:\Users\elias.larsson10\Desktop\Lektion programmering\Telefon lista\Telefon lista\obj\Debug\Telefon lista.csproj.AssemblyReference.cache
+C:\Users\elias.larsson10\Desktop\Lektion programmering\Telefon lista\Telefon lista\obj\Debug\Telefon lista.csproj.CoreCompileInputs.cache
+C:\Users\elias.larsson10\Desktop\Lektion programmering\Telefon lista\Telefon lista\bin\Debug\Telefon lista.exe.config
+C:\Users\elias.larsson10\Desktop\Lektion programmering\Telefon lista\Telefon lista\bin\Debug\Telefon lista.exe
+C:\Users\elias.larsson10\Desktop\Lektion programmering\Telefon lista\Telefon lista\bin\Debug\Telefon lista.pdb
+C:\Users\elias.larsson10\Desktop\Lektion programmering\Telefon lista\Telefon lista\obj\Debug\Telefon lista.exe
+C:\Users\elias.larsson10\Desktop\Lektion programmering\Telefon lista\Telefon lista\obj\Debug\Telefon lista.pdb
